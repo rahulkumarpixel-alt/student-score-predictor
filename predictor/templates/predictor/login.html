@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Log In - Student Score Predictor</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(rgba(221, 11, 162, 0.45), rgba(0,0,0,0.45)),
+                  url("{% static 'predictor/bg.jpeg' %}") no-repeat center center / cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card { background: rgba(203, 12, 194, 0.95); padding: 30px; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.25); width: 100%; max-width: 380px; }
+    input { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 6px; margin-top: 4px; }
+    button { width: 100%; background: #2563eb; color: #fff; border: none; padding: 10px; border-radius: 6px; cursor: pointer; font-size: 15px; margin-top: 8px; }
+    button:hover { background: #1d4ed8; }
+    a { color: #2563eb; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 style="margin-top: 0;">Log In</h2>
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit">Log In</button>
+    </form>
+    <p style="text-align: center; margin-bottom: 0;">No account yet? <a href="{% url 'signup' %}">Sign Up</a></p>
+  </div>
+</body>
+</html>

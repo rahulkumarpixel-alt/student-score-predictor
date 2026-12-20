@@ -1,0 +1,17 @@
+{
+  "features": [
+    "study_hours",
+    "attendance",
+    "previous_score",
+    "assignments_completed",
+    "sleep_hours"
+  ],
+  "intercept": -17.295390372073765,
+  "weights": [
+    2.872990866969333,
+    0.2775015596352291,
+    0.4463743262876655,
+    1.2173032368416143,
+    0.8050600213385498
+  ]
+}
